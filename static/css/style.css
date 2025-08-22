@@ -1,0 +1,103 @@
+.bg{
+    background: url("../product_images/Firefly_-A\ clean\ and\ modern\ background\ image\ of\ a\ grocery\ store\ with\ fresh\ fruits\ and\ vegetab\ 671073.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfaf4;
+    margin: 0;
+    padding: 0;
+}
+
+.d{
+    display: flex;
+    gap: 10px;
+}
+a {
+    margin-left: 10px;
+    text-decoration: none;
+    color:#007bff;
+}
+.center-box {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+}
+.center {
+    text-align: center;
+}
+ul.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+}
+ul.products li {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #ccc;
+    width: 150px;
+    text-align: center;
+}
+input[type="text"], input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.reg {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.re {
+    padding: 10px 20px;
+    background-color: hsl(16, 100%, 50%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* default desktop styles first */
+.product-card {
+  width: 30%;
+  float: left;
+  margin: 1%;
+}
+
+/* For tablets */
+@media screen and (max-width: 768px) {
+  .product-card {
+    width: 45%;
+  }
+}
+
+/* For phones */
+@media screen and (max-width: 480px) {
+  .product-card {
+    width: 100%;
+    float: none;
+  }
+}
+
